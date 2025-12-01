@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple CI/CD App</title>
+</head>
+<body>
+    <h1>Simple CI/CD App (With Database)</h1>
+    
+    <form method="POST">
+        <input type="text" name="name" placeholder="Enter name" required>
+        <button type="submit">Add</button>
+    </form>
+
+    <h2>Saved Names:</h2>
+    <ul>
+        {% for u in users %}
+            <li>{{ u[0] }}</li>
+        {% endfor %}
+    </ul>
+
+</body>
+</html>
